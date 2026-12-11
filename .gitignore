@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+backend/uploads/
+
+# Node / Expo
+node_modules/
+.expo/
+
+# Local databases and editor/tool folders
+*.db
+*.db-journal
+.vscode/
+.github/modernize/
